@@ -1,0 +1,30 @@
+CAMPUS BUS / TRANSPORT MANAGEMENT SYSTEM — RUN GUIDE
+
+Files:
+- transport.py
+- demo.py  (your uploaded file is named demo (1).py; rename it to demo.py)
+
+1) Put transport.py and demo.py in the SAME folder.
+2) Open terminal in that folder.
+3) Run: python demo.py
+   This runs the automated test cases and prints validation, search,
+   recommendation and occupancy results.
+4) Run: python transport.py
+   This opens the interactive menu.
+
+Suggested live demonstration:
+- Choose 2 (Search area), enter Ballabgarh.
+- Choose 3 (Book seat), enter S26CSEU3507 and R25.
+- Choose 4 (Occupancy report).
+- Choose 5 (Exit).
+
+Notes:
+- The demo generates sample bookings using a fixed random seed.
+- The sample routes and bookings are simulated; they are not official
+  Bennett University transport records.
+- The demo.py test run completed successfully (exit code 0).
+- The automated demo output is captured in demo_output_screenshot.png.
+- The interactive sample session is captured in interactive_menu_screenshot.png.
+
+If you want the exact automated output again, use a clean folder or remove
+the generated routes.csv and bookings.csv before rerunning demo.py.
